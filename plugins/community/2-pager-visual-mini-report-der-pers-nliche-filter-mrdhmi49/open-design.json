@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "2-pager-visual-mini-report-der-pers-nliche-filter-mrdhmi49",
+  "title": "2-Pager Visual Mini-Report — \"Der persönliche Filter\"",
+  "version": "0.1.0",
+  "description": "Ein 2-Pager Visual-Mini-Report für **Geschäftsführer:innen und HR-Verantwortliche im DACH-Mittelstand (200–2.000 MA)**, der ein einziges Argument trägt:",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

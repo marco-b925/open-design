@@ -1,0 +1,19 @@
+{
+  "candidateId": "97f43f47-b12b-4d09-9beb-07cf4f19e9d2",
+  "projectId": "79f43bdd-8e1e-4fbc-95e9-bdd0d06a8ef2",
+  "runId": "a6bab7cc-f17f-4f02-b342-10e9d4c194e8",
+  "conversationId": "3a1fa8ea-c9c9-462e-a397-4b8f92d6c3b9",
+  "provenance": {
+    "summary": "Detected from plan.md after a successful run.",
+    "detectedAt": 1783600327389
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "plan.md",
+      "label": "plan.md",
+      "size": 21789,
+      "copied": true
+    }
+  ]
+}
